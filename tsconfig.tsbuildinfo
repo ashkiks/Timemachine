@@ -1,1 +1,0 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/components/bugfinder.tsx","./src/components/codeeditor.tsx","./src/components/inspector.tsx","./src/components/timeline.tsx","./src/engine/bugfinder.ts","./src/engine/interpreter.ts","./src/engine/lexer.ts","./src/engine/parser.ts","./src/engine/replay.ts","./src/engine/types.ts"],"version":"5.6.3"}
