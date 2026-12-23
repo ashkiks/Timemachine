@@ -1,0 +1,5 @@
+// Inspect the extra pass caused by an inclusive loop bound.
+for (int i = 0; i <= 5; i++) {
+  int value = 5 - i;
+  printf("%d", value);
+}

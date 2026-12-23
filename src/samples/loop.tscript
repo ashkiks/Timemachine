@@ -1,0 +1,5 @@
+// Watch a computed value change on each pass through the loop.
+for (int i = 0; i < 5; i++) {
+  int total = i * 2;
+  printf("%d\n", total);
+}
